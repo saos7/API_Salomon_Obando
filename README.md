@@ -2,8 +2,6 @@
 
 Este proyecto consume [JSONPlaceholder](https://jsonplaceholder.typicode.com), una API pública de prueba. Permite practicar solicitudes HTTP con distintos grupos de datos.
 
-> **Estado del proyecto:** el flujo CRUD de `posts` está implementado como ejemplo. Los demás grupos aparecen en el menú, pero sus operaciones deben ser desarrolladas por los estudiantes.
-
 ---
 
 ## Ejecutar la aplicación
